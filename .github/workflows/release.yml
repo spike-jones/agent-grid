@@ -61,7 +61,7 @@ jobs:
         with:
           tagName: ${{ github.ref_name }}
           releaseName: ${{ github.ref_name }}
-          releaseBody: 'See [CHANGELOG.md](https://github.com/BraydenPB/agent-grid/blob/master/CHANGELOG.md) for details.'
+          releaseBody: 'See [CHANGELOG.md](https://github.com/${{ github.repository }}/blob/master/CHANGELOG.md) for details.'
           # Must be a published, non-prerelease release for the /releases/latest/
           # endpoint to resolve: GitHub excludes both drafts and prereleases from
           # /latest/. The alpha/beta suffix in the version string conveys pre-GA

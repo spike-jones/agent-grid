@@ -38,13 +38,13 @@ Run Claude Code, Codex, Gemini CLI, Aider, OpenCode, or any CLI tool side-by-sid
 ### Install & Run
 
 ```bash
-git clone https://github.com/BraydenPB/agent-grid.git
+git clone https://github.com/spike-jones/agent-grid.git
 cd agent-grid
 npm install
 npm run tauri dev
 ```
 
-Pre-built binaries are published on the [Releases](https://github.com/BraydenPB/agent-grid/releases) page.
+Pre-built binaries are published on the [Releases](https://github.com/spike-jones/agent-grid/releases) page.
 
 ### Build for Production
 

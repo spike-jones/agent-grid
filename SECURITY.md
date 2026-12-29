@@ -15,7 +15,7 @@ the latest pre-release only.
 Please **do not** open a public GitHub issue for security vulnerabilities.
 
 Instead, use GitHub's private vulnerability reporting:
-<https://github.com/BraydenPB/agent-grid/security/advisories/new>
+<https://github.com/spike-jones/agent-grid/security/advisories/new>
 
 Include:
 
